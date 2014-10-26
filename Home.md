@@ -1,1 +1,1 @@
-Welcome to the web-programming wiki!
+[Решения заданий занятия 1](Решения-заданий-занятия-1)
