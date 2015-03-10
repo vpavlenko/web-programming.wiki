@@ -2,3 +2,5 @@
 
 Мыльников Дмитрий, асп ФОПФ http://178.62.62.62:8001/
 https://github.com/dmylnikov/web-gjango-first
+
+Ружанская Анастасия, 319 , https://dkcecgkgty.localtunnel.me
