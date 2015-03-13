@@ -4,3 +4,5 @@
 https://github.com/dmylnikov/web-gjango-first
 
 Ружанская Анастасия, 319 , https://dkcecgkgty.localtunnel.me
+
+Фатыхов Булат, 177, http://95.85.28.36/
