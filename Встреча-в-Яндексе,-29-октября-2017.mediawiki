@@ -1,0 +1,40 @@
+{{toc}}
+
+telegram: [https://t.me/joinchat/AC61lxBz13eJiq8WHB4LVQ чатик]
+Очередь задач: [https://tracker.yandex.ru/FULLSTACK FULLSTACK]
+
+
+==Описание==
+1. [https://github.com/vpavlenko/web-programming Курс Виталия на Github]
+
+==Настраеваем Frontend==
+===Подготовка React проекта===
+1. Вот [https://nodejs.org/en/ отсюда] скачиваем node.js (npm)
+2. Теперь на локальной машине можем пользоваться <code>npm install</code>, <code>npm start</code>, <code>npm build</code>
+3. Вот [https://github.com/facebookincubator/create-react-app здесь] лежит репозиторий позволяющий из коробки делать проект на react.
+4. Клонившем его  с помощью <code>git clone https://github.com/facebookincubator/create-react-app.git</code>
+5. Согласно инструкции в его папке выполняем <code>create-react-app Название проекта</code>
+6. Перейдя в папку проекта делаем <code>npm start</code> и в браузере должен открыться новый проект.
+7. Устанавливаем плагины для dev tool в браузере [redux https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd], [react https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=ru]
+
+==Frontend Проекты==
+1. [https://tracker.yandex.ru/FULLSTACK-1 ToDo list]
+
+==Конспекты занятий==
+
+==Полезные ссылки==
+===Frontend===
+1. [https://iamakulov.com/talks/redux-in-real-life/ Статья про Redux]
+2. [https://github.com/gothinkster/realworld Проект чтобы посмотреть, как работает react и redux] + [https://raw.githubusercontent.com/gothinkster/realworld/master/api/Conduit.postman_collection.json документация] через  postman
+3. База данных в виде jsonа для независимости от backend [https://firebase.google.com/docs/database/web/start firebase]
+4. [https://github.com/ReactNativeNews/React-Native-Apps Репозиторий] для создания мобильных приложений react native
+5. [https://github.com/react-community/create-react-native-app Аналог] create-react-app для react native
+====Обучающие порталы====
+1. Верстка HTML, CSS - [https://htmlacademy.ru/courses/layout htmlacademy]
+2. JavaScript - [http://learn.javascript.ru/?map learn.javascript]
+====Обучающие материалы @dan_abramov====
+1. [https://egghead.io/courses/getting-started-with-redux redux]
+2. [https://egghead.io/courses/building-react-applications-with-idiomatic-redux react + redux]
+====Стили для react====
+1. [http://www.material-ui.com/ Material-UI]
+2. [https://react-bootstrap.github.io react-bootstrap]
